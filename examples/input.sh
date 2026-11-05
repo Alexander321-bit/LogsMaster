@@ -1,0 +1,1 @@
+go run ../cmd/app --path https://raw.githubusercontent.com/elastic/examples/master/Common%20Data%20Formats/nginx_logs/nginx_logs --format json --output ./report.json

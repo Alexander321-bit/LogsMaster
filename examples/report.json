@@ -1,0 +1,170 @@
+{
+  "files": [
+    "https://raw.githubusercontent.com/elastic/examples/master/Common%20Data%20Formats/nginx_logs/nginx_logs"
+  ],
+  "requestsPerDate": [
+    {
+      "date": "2015-05-29",
+      "totalRequestsCount": 2836,
+      "totalRequestsPercentage": 5.51,
+      "weekday": "Friday"
+    },
+    {
+      "date": "2015-05-30",
+      "totalRequestsCount": 2876,
+      "totalRequestsPercentage": 5.59,
+      "weekday": "Saturday"
+    },
+    {
+      "date": "2015-06-04",
+      "totalRequestsCount": 896,
+      "totalRequestsPercentage": 1.74,
+      "weekday": "Thursday"
+    },
+    {
+      "date": "2015-05-19",
+      "totalRequestsCount": 2831,
+      "totalRequestsPercentage": 5.5,
+      "weekday": "Tuesday"
+    },
+    {
+      "date": "2015-05-23",
+      "totalRequestsCount": 2892,
+      "totalRequestsPercentage": 5.62,
+      "weekday": "Saturday"
+    },
+    {
+      "date": "2015-05-24",
+      "totalRequestsCount": 2853,
+      "totalRequestsPercentage": 5.54,
+      "weekday": "Sunday"
+    },
+    {
+      "date": "2015-05-26",
+      "totalRequestsCount": 2879,
+      "totalRequestsPercentage": 5.59,
+      "weekday": "Tuesday"
+    },
+    {
+      "date": "2015-06-02",
+      "totalRequestsCount": 2864,
+      "totalRequestsPercentage": 5.57,
+      "weekday": "Tuesday"
+    },
+    {
+      "date": "2015-05-21",
+      "totalRequestsCount": 2881,
+      "totalRequestsPercentage": 5.6,
+      "weekday": "Thursday"
+    },
+    {
+      "date": "2015-05-22",
+      "totalRequestsCount": 2879,
+      "totalRequestsPercentage": 5.59,
+      "weekday": "Friday"
+    },
+    {
+      "date": "2015-05-28",
+      "totalRequestsCount": 2852,
+      "totalRequestsPercentage": 5.54,
+      "weekday": "Thursday"
+    },
+    {
+      "date": "2015-05-31",
+      "totalRequestsCount": 2863,
+      "totalRequestsPercentage": 5.56,
+      "weekday": "Sunday"
+    },
+    {
+      "date": "2015-06-01",
+      "totalRequestsCount": 2837,
+      "totalRequestsPercentage": 5.51,
+      "weekday": "Monday"
+    },
+    {
+      "date": "2015-06-03",
+      "totalRequestsCount": 2825,
+      "totalRequestsPercentage": 5.49,
+      "weekday": "Wednesday"
+    },
+    {
+      "date": "2015-05-17",
+      "totalRequestsCount": 1966,
+      "totalRequestsPercentage": 3.82,
+      "weekday": "Sunday"
+    },
+    {
+      "date": "2015-05-20",
+      "totalRequestsCount": 2851,
+      "totalRequestsPercentage": 5.54,
+      "weekday": "Wednesday"
+    },
+    {
+      "date": "2015-05-27",
+      "totalRequestsCount": 2887,
+      "totalRequestsPercentage": 5.61,
+      "weekday": "Wednesday"
+    },
+    {
+      "date": "2015-05-18",
+      "totalRequestsCount": 2855,
+      "totalRequestsPercentage": 5.55,
+      "weekday": "Monday"
+    },
+    {
+      "date": "2015-05-25",
+      "totalRequestsCount": 2839,
+      "totalRequestsPercentage": 5.52,
+      "weekday": "Monday"
+    }
+  ],
+  "resources": [
+    {
+      "resource": "/downloads/product_1",
+      "totalRequestsCount": 30285
+    },
+    {
+      "resource": "/downloads/product_2",
+      "totalRequestsCount": 21104
+    },
+    {
+      "resource": "/downloads/product_3",
+      "totalRequestsCount": 73
+    }
+  ],
+  "responseCodes": [
+    {
+      "code": 304,
+      "totalResponsesCount": 13330
+    },
+    {
+      "code": 200,
+      "totalResponsesCount": 4028
+    },
+    {
+      "code": 404,
+      "totalResponsesCount": 33876
+    },
+    {
+      "code": 206,
+      "totalResponsesCount": 186
+    },
+    {
+      "code": 403,
+      "totalResponsesCount": 38
+    },
+    {
+      "code": 416,
+      "totalResponsesCount": 4
+    }
+  ],
+  "responseSizeInBytes": {
+    "average": 659509.51,
+    "max": 86377168,
+    "p95": 1768
+  },
+  "totalRequestsCount": 51462,
+  "uniqueProtocols": [
+    "HTTP/1.1"
+  ]
+}
